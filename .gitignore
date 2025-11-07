@@ -1,3 +1,11 @@
-node_modules/ 
-venv/ 
-vendor/ 
+# Ignore environment files and credentials
+.env
+config.php
+.key
+.pem
+node_modules/
+vendor/
+__pycache__/
+.log
+.sqlite
+.db
